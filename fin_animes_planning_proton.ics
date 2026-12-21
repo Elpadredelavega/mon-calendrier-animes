@@ -5,72 +5,60 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270323
 DESCRIPTION:Dernier épisode (25) théorique calculé le 23/03/2027.
 SUMMARY:Nia Liston: The Merciless Maiden
-UID:1c554e8c-9b4d-4d08-aa47-f165cf8f2d5e@1c55.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261221
-DESCRIPTION:Dernier épisode (12) théorique calculé le 21/12/2026.
-SUMMARY:Hello\, I am a Witch and my Crush Wants me to Make a Love Potion!
-UID:e481e8d1-a67e-4302-8866-44ca656d4f11@e481.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261224
-DESCRIPTION:Dernier épisode (12) théorique calculé le 24/12/2026.
-SUMMARY:The Iceblade Sorcerer Shall Rule the World II
-UID:8d3e1424-6cde-4244-98ae-465b1b46e0c3@8d3e.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261227
-DESCRIPTION:Dernier épisode (13) théorique calculé le 27/12/2026.
-SUMMARY:Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!
-UID:a004d043-0a7e-4249-bf65-e6798dc6657a@a004.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261223
-DESCRIPTION:Dernier épisode (12) théorique calculé le 23/12/2026.
-SUMMARY:Sasaki and Peeps Season 2
-UID:43f7064e-737f-4c6b-a25c-efba0703345b@43f7.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261220
-DESCRIPTION:Dernier épisode (12) théorique calculé le 20/12/2026.
-SUMMARY:Even Though I'm a Super Timid Noble Girl\, I Accepted the Bet From My Cunning Fiancé
-UID:1ee3899a-7299-4d27-8998-b40658dee54d@1ee3.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261226
-DESCRIPTION:Dernier épisode (12) théorique calculé le 26/12/2026.
-SUMMARY:Even the Student Council Has Its Holes!
-UID:96557329-369b-47c0-aa85-63eb40d4d26e@9655.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261220
-DESCRIPTION:Dernier épisode (12) théorique calculé le 20/12/2026.
-SUMMARY:I'm Dating a Dark Summoner
-UID:a36cad4d-98bf-4785-9d7a-93e3a587d70f@a36c.org
+UID:56be3ec7-5949-4247-a152-1117b427094b@56be.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261224
 DESCRIPTION:Dernier épisode (12) théorique calculé le 24/12/2026.
 SUMMARY:Girls und Panzer: Motto Love Love Sakusen desu!
-UID:a93ca965-a078-4872-a750-9fea032c4aed@a93c.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261224
-DESCRIPTION:Dernier épisode (26) théorique calculé le 24/12/2026.
-SUMMARY:The Exiled Heavy Knight Knows How to Game the System
-UID:48f00fa3-957a-403f-a0f6-c5510678380f@48f0.org
+UID:1e137585-4708-443c-9d9e-9650c0fcaa4a@1e13.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261222
 DESCRIPTION:Dernier épisode (12) théorique calculé le 22/12/2026.
 SUMMARY:The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life
-UID:220d1f47-0791-402a-9d8c-daa4378f5c45@220d.org
+UID:7dc287ba-e034-4843-b950-70752d73a229@7dc2.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261221
+DESCRIPTION:Dernier épisode (12) théorique calculé le 21/12/2026.
+SUMMARY:Hello\, I am a Witch and my Crush Wants me to Make a Love Potion!
+UID:a8b98592-8e66-4c35-b8fd-fda52f674c96@a8b9.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261227
+DESCRIPTION:Dernier épisode (13) théorique calculé le 27/12/2026.
+SUMMARY:Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!
+UID:c8c38714-7a88-4660-ada7-ad7f9413115b@c8c3.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261223
+DESCRIPTION:Dernier épisode (12) théorique calculé le 23/12/2026.
+SUMMARY:Sasaki and Peeps Season 2
+UID:1f9d3728-7f1a-455a-842d-fcbde0e8db25@1f9d.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261224
 DESCRIPTION:Dernier épisode (13) théorique calculé le 24/12/2026.
 SUMMARY:The Ramparts of Ice Season 2
-UID:b7a7bad0-e0f0-4465-a7a2-709347d2cb80@b7a7.org
+UID:382bd80d-0d72-4861-8e9d-e3610cfb6685@382b.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261226
+DESCRIPTION:Dernier épisode (12) théorique calculé le 26/12/2026.
+SUMMARY:Even the Student Council Has Its Holes!
+UID:bfd717ed-a959-4dd0-a208-4fd41b8e863d@bfd7.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261224
+DESCRIPTION:Dernier épisode (26) théorique calculé le 24/12/2026.
+SUMMARY:The Exiled Heavy Knight Knows How to Game the System
+UID:55354445-4fa9-4419-aa08-46303b857506@5535.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261224
+DESCRIPTION:Dernier épisode (12) théorique calculé le 24/12/2026.
+SUMMARY:The Iceblade Sorcerer Shall Rule the World II
+UID:e7dbe04b-edff-442d-89a8-9ff01ec12d2b@e7db.org
 END:VEVENT
 END:VCALENDAR
