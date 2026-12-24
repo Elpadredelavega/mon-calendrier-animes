@@ -2,57 +2,45 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261227
-DESCRIPTION:Dernier épisode (13) théorique calculé le 27/12/2026.
-SUMMARY:Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!
-UID:abd24d73-0298-451c-829a-7ddcb7d32986@abd2.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261223
-DESCRIPTION:Dernier épisode (12) théorique calculé le 23/12/2026.
-SUMMARY:The World's Strongest Witch
-UID:52f1fd20-23bc-4902-9c94-d9bf1c3229b1@52f1.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261224
-DESCRIPTION:Dernier épisode (12) théorique calculé le 24/12/2026.
-SUMMARY:Girls und Panzer: Motto Love Love Sakusen desu!
-UID:3b87e36b-b7f3-497e-a2e9-e4b001a82f65@3b87.org
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270330
 DESCRIPTION:Dernier épisode (25) théorique calculé le 30/03/2027.
 SUMMARY:Nia Liston: The Merciless Maiden
-UID:2adeefbb-1399-4ad8-a986-22a70b16aa41@2ade.org
+UID:60b9db55-2cb4-4cc3-b9a7-0c85e900afab@60b9.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261224
-DESCRIPTION:Dernier épisode (12) théorique calculé le 24/12/2026.
-SUMMARY:The Iceblade Sorcerer Shall Rule the World II
-UID:02a8b87b-b054-4587-96c6-088dbfdec918@02a8.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261226
-DESCRIPTION:Dernier épisode (12) théorique calculé le 26/12/2026.
-SUMMARY:Even the Student Council Has Its Holes!
-UID:27aa791c-6d49-449d-a9c5-5716d4ad67a0@27aa.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261224
-DESCRIPTION:Dernier épisode (13) théorique calculé le 24/12/2026.
-SUMMARY:The Ramparts of Ice Season 2
-UID:d2a552a7-1c2d-4676-8cc8-a545db8fa22a@d2a5.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261223
-DESCRIPTION:Dernier épisode (12) théorique calculé le 23/12/2026.
-SUMMARY:Sasaki and Peeps Season 2
-UID:03c672ee-e94e-4cf0-a2a0-19a5d85fdd48@03c6.org
+DTSTART;VALUE=DATE:20261227
+DESCRIPTION:Dernier épisode (13) théorique calculé le 27/12/2026.
+SUMMARY:Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!
+UID:d15301c1-e63c-41af-909d-281a2f796ba0@d153.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261224
 DESCRIPTION:Dernier épisode (26) théorique calculé le 24/12/2026.
 SUMMARY:The Exiled Heavy Knight Knows How to Game the System
-UID:e4ab5132-bab1-404b-9f09-448609ecbe8c@e4ab.org
+UID:2fdf253e-45fa-46a4-8956-b1cb9b92cddd@2fdf.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261224
+DESCRIPTION:Dernier épisode (12) théorique calculé le 24/12/2026.
+SUMMARY:The Iceblade Sorcerer Shall Rule the World II
+UID:2eea9052-7ca5-473b-9c81-7568b10fb809@2eea.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261224
+DESCRIPTION:Dernier épisode (13) théorique calculé le 24/12/2026.
+SUMMARY:The Ramparts of Ice Season 2
+UID:c80aa574-da25-466f-a189-99f1a1144c81@c80a.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261226
+DESCRIPTION:Dernier épisode (12) théorique calculé le 26/12/2026.
+SUMMARY:Even the Student Council Has Its Holes!
+UID:d1a96dec-24c7-487b-8223-550694b4ee09@d1a9.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261224
+DESCRIPTION:Dernier épisode (12) théorique calculé le 24/12/2026.
+SUMMARY:Girls und Panzer: Motto Love Love Sakusen desu!
+UID:a4c069a5-607a-4256-a6d8-c0b47f470624@a4c0.org
 END:VEVENT
 END:VCALENDAR
