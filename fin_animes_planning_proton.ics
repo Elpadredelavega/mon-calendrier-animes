@@ -2,45 +2,27 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270330
-DESCRIPTION:Dernier épisode (25) théorique calculé le 30/03/2027.
-SUMMARY:Nia Liston: The Merciless Maiden
-UID:60b9db55-2cb4-4cc3-b9a7-0c85e900afab@60b9.org
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261227
 DESCRIPTION:Dernier épisode (13) théorique calculé le 27/12/2026.
 SUMMARY:Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!
-UID:d15301c1-e63c-41af-909d-281a2f796ba0@d153.org
+UID:58641235-756a-4476-81a4-e0f261d910b4@5864.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261224
-DESCRIPTION:Dernier épisode (26) théorique calculé le 24/12/2026.
-SUMMARY:The Exiled Heavy Knight Knows How to Game the System
-UID:2fdf253e-45fa-46a4-8956-b1cb9b92cddd@2fdf.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261224
-DESCRIPTION:Dernier épisode (12) théorique calculé le 24/12/2026.
-SUMMARY:The Iceblade Sorcerer Shall Rule the World II
-UID:2eea9052-7ca5-473b-9c81-7568b10fb809@2eea.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261224
-DESCRIPTION:Dernier épisode (13) théorique calculé le 24/12/2026.
-SUMMARY:The Ramparts of Ice Season 2
-UID:c80aa574-da25-466f-a189-99f1a1144c81@c80a.org
+DTSTART;VALUE=DATE:20261227
+DESCRIPTION:Dernier épisode (12) théorique calculé le 27/12/2026.
+SUMMARY:Full Clearing Another World under a Goddess with Zero Believers
+UID:c7af47cd-608c-4126-8004-2750f1476108@c7af.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261226
 DESCRIPTION:Dernier épisode (12) théorique calculé le 26/12/2026.
 SUMMARY:Even the Student Council Has Its Holes!
-UID:d1a96dec-24c7-487b-8223-550694b4ee09@d1a9.org
+UID:986e2433-cdaa-41f5-a1d2-7056486551d7@986e.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261224
-DESCRIPTION:Dernier épisode (12) théorique calculé le 24/12/2026.
-SUMMARY:Girls und Panzer: Motto Love Love Sakusen desu!
-UID:a4c069a5-607a-4256-a6d8-c0b47f470624@a4c0.org
+DTSTART;VALUE=DATE:20270330
+DESCRIPTION:Dernier épisode (25) théorique calculé le 30/03/2027.
+SUMMARY:Nia Liston: The Merciless Maiden
+UID:4e0e4c45-0264-4b37-81d8-3d6d6959ad59@4e0e.org
 END:VEVENT
 END:VCALENDAR
