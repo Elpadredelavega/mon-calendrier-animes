@@ -2,27 +2,21 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261226
-DESCRIPTION:Dernier épisode (12) théorique calculé le 26/12/2026.
-SUMMARY:Even the Student Council Has Its Holes!
-UID:8bc7d67a-bfcd-4535-905d-a3ee50683b80@8bc7.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261227
-DESCRIPTION:Dernier épisode (12) théorique calculé le 27/12/2026.
-SUMMARY:Full Clearing Another World under a Goddess with Zero Believers
-UID:d5f81655-b2b7-4c55-b4f7-6d83e3411c58@d5f8.org
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270330
 DESCRIPTION:Dernier épisode (25) théorique calculé le 30/03/2027.
 SUMMARY:Nia Liston: The Merciless Maiden
-UID:4980a3c8-616f-4f21-b712-f4923cd45699@4980.org
+UID:ac0c99df-36a9-46da-96d9-1ba07721beec@ac0c.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261227
 DESCRIPTION:Dernier épisode (13) théorique calculé le 27/12/2026.
 SUMMARY:Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!
-UID:57710be5-2473-4e82-848a-23b3fa967bad@5771.org
+UID:c4dcb1d1-6f21-4383-9a35-e334b3af5866@c4dc.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261227
+DESCRIPTION:Dernier épisode (12) théorique calculé le 27/12/2026.
+SUMMARY:Full Clearing Another World under a Goddess with Zero Believers
+UID:a6421543-f2b3-4dd7-bf3f-fa88049a2049@a642.org
 END:VEVENT
 END:VCALENDAR
