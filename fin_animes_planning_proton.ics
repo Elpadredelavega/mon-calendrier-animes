@@ -2,21 +2,21 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270322
+DESCRIPTION:Dernier épisode (12) théorique calculé le 22/03/2027.
+SUMMARY:Welcome to Demon School! Iruma-kun: IruMafia Edition
+UID:d69afa14-b26d-483a-9e7d-3ef49842e915@d69a.org
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270330
 DESCRIPTION:Dernier épisode (25) théorique calculé le 30/03/2027.
 SUMMARY:Nia Liston: The Merciless Maiden
-UID:ac0c99df-36a9-46da-96d9-1ba07721beec@ac0c.org
+UID:82b458e5-cc62-4575-a1ff-1609a7df359a@82b4.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261227
-DESCRIPTION:Dernier épisode (13) théorique calculé le 27/12/2026.
-SUMMARY:Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!
-UID:c4dcb1d1-6f21-4383-9a35-e334b3af5866@c4dc.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261227
-DESCRIPTION:Dernier épisode (12) théorique calculé le 27/12/2026.
-SUMMARY:Full Clearing Another World under a Goddess with Zero Believers
-UID:a6421543-f2b3-4dd7-bf3f-fa88049a2049@a642.org
+DTSTART;VALUE=DATE:20270326
+DESCRIPTION:Dernier épisode (12) théorique calculé le 26/03/2027.
+SUMMARY:The Guy She Was Interested In Wasn't a Guy At All
+UID:34ae004a-ef40-4a0e-a708-988d34d25b1b@34ae.org
 END:VEVENT
 END:VCALENDAR
