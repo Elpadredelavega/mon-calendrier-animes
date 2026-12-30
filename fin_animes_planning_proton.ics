@@ -5,18 +5,18 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270326
 DESCRIPTION:Dernier épisode (12) théorique calculé le 26/03/2027.
 SUMMARY:The Guy She Was Interested In Wasn't a Guy At All
-UID:e30e2242-2c02-40f0-901a-f9e19f199dcc@e30e.org
+UID:e198688a-75dd-48d8-8706-2247f70e5dd5@e198.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270322
 DESCRIPTION:Dernier épisode (12) théorique calculé le 22/03/2027.
 SUMMARY:Welcome to Demon School! Iruma-kun: IruMafia Edition
-UID:6231cc7b-a60a-4fa8-87c1-96974e92365d@6231.org
+UID:2a9d3068-ac1e-4ba2-922d-67502c5aa7f7@2a9d.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270330
 DESCRIPTION:Dernier épisode (25) théorique calculé le 30/03/2027.
 SUMMARY:Nia Liston: The Merciless Maiden
-UID:cc585b7c-ca3d-4e87-9c7b-ffb81e8e4ebc@cc58.org
+UID:18605c5d-4afd-49c5-a96d-66369712743e@1860.org
 END:VEVENT
 END:VCALENDAR
