@@ -2,21 +2,21 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270322
-DESCRIPTION:Dernier épisode (12) théorique calculé le 22/03/2027.
-SUMMARY:Welcome to Demon School! Iruma-kun: IruMafia Edition
-UID:50e0d3f8-9959-4ae5-8a5d-f93e3cf36d37@50e0.org
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270330
 DESCRIPTION:Dernier épisode (25) théorique calculé le 30/03/2027.
 SUMMARY:Nia Liston: The Merciless Maiden
-UID:4058e27a-3c30-42cc-aa49-fd9f5dfb1f4b@4058.org
+UID:999987e5-b570-4271-ac27-56751cecdd4a@9999.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270326
 DESCRIPTION:Dernier épisode (12) théorique calculé le 26/03/2027.
 SUMMARY:The Guy She Was Interested In Wasn't a Guy At All
-UID:f51a79c9-6866-4805-afb7-e39e182273d4@f51a.org
+UID:3a1607bc-8778-4bcf-84b1-5211172d00ef@3a16.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270322
+DESCRIPTION:Dernier épisode (12) théorique calculé le 22/03/2027.
+SUMMARY:Welcome to Demon School! Iruma-kun: IruMafia Edition
+UID:6d380336-1742-4248-842a-8deba1e9aa27@6d38.org
 END:VEVENT
 END:VCALENDAR
